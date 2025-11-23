@@ -1,0 +1,19 @@
+title: Audiometer App
+description: Legal pages for the Audiometer app
+baseurl: ""
+url: "http://localhost:4000"
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - _layouts
+  - _includes
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - package.json
+  - package-lock.json
